@@ -15,3 +15,4 @@ function calculateTotal(){
 
     document.getElementById("total").innerHTML = "Total: Rs " + total;
 }
+document.getElementById("title").innerText = "Welcome to StyleHub";
